@@ -1,0 +1,2 @@
+# Momen Inersia dan Tegangan Lentur
+berperan dalam perancangan balok dan elemen struktural lainnya. Momen inersia menggambarkan kemampuan suatu penampang untuk menahan pembebanan terhadap momen lentur.

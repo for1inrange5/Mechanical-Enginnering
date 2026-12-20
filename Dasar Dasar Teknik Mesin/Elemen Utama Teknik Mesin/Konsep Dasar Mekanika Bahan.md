@@ -3,8 +3,4 @@ Mekanika bahan adalah cabang ilmu teknik yang mempelajari perilaku material keti
 
 Studi ini tidak hanya membantu dalam menentukan kekuatan dan ketahanan suatu material tetapi juga dalam merancang struktur yang aman dan efisien.
 
-Konsep utama dalam mekanika bahan adalah **tegangan** dan **regangan**. Tegangan merupakan gaya per satuan luas yang bekerja pada suatu material akibat pembebanan, Regangan di sisi lain adalah perubahan bentuk atau deformasi suatu material akibat tegangan yang diberikan.
-
-Tegangan dan regangan ini sering kali memiliki hubungan linier dalam batas elastis material, yang dikenal sebagai hukum Hooke. Hukum ini menyatakan bahwa dalam batas elastis, tegangan berbanding lurus dengan regangan, dengan konstanta pembanding yang disebut **modulus elastisitas** atau **modulus Young.**
-
-
+Konsep utama dalam mekanika bahan adalah [[Tegangan dan Regangan]] Selain tegangan dan regangan, mekanika bahan juga membahas [[Elastisitas dan Plastisitas]]. Dalam analisis mekanika bahan, terdapat juga konsep [[Momen Inersia dan Tegangan Lentur]]
