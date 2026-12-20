@@ -2,7 +2,7 @@
 
 ---
 
-## Perbedaan Enjin dan Mesin
+## Perbedaan Enjin dan Mesin - Scribd
 
 Membahas perbedaan Engine dan Machine, penjelasan mekanisme dan mesin, mekanisasi, dan prinsip-prinsip dasar perencanaan elemen mesin.
 
