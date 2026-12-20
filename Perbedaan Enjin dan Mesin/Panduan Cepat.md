@@ -1,6 +1,0 @@
-[[Pengertian Elemen Mesin]]
-[[Perbedaan Engine dan Machine]]
-[[Mekanisme dan Mesin]]
-[[Rantai Kinematis dan Derajat Kebebasan]]
-[[Mekanisasi]]
-[[Prinsip-Prinsip Dasar Perencanaan Elemen Mesin]]
