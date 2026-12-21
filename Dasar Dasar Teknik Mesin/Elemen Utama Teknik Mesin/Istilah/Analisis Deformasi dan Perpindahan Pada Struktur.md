@@ -1,0 +1,9 @@
+# Analisis Deformasi dan Perpindahan Pada Struktur
+Proses menghitung seberapa jauh suatu elemen struktur berubah bentuk dan bergeser dari posisi awalnya saat menerima beban. Jika analisis tegangan menjawab _"apakah struktur ini akan patah?"_ dan analisis tekuk menjawab _"apakah struktur ini akan kehilangan stabilitas?"_, maka analisis ini menjawab pertanyaan ketiga yang sama pentingnya: **"apakah struktur ini cukup kaku untuk tetap berfungsi dengan baik?"**
+
+- **Deformasi (**_**Deformation**_**):** Perubahan **bentuk atau ukuran internal** suatu benda akibat beban misalnya memanjang, memendek, melengkung, atau terpuntir. Perubahan relatif per satuan panjang/sudutnya disebut **regangan (**_**strain**_**)**.
+- **Perpindahan (**_**Displacement**_**):** Perubahan **posisi** suatu titik pada struktur dari koordinat awalnya ke koordinat baru. Perpindahan terbagi menjadi dua komponen:
+	- **Translasi (defleksi / lendutan,** **$y$** **atau** **$\delta$****): Pergeseran linear suatu titik (contohnya seberapa jauh bagian tengah balok turun).
+	- **Rotasi (kemiringan /** _**slope**_**,** **$\theta$****): Perubahan sudut kemiringan garis sumbu atau penampang pada titik tersebut
+
+Deformasi yang berlebihan pada suatu struktur dapat menyebabkan masalah fungsional, seperti jembatan yang terlalu melengkung atau bangunan yang mengalami penurunan signifikan. Oleh karena itu, insinyur menggunakan metode seperti **analisis balok statis tertentu dan tak tentu**,serta prinsip energi seperti **teorema Castigliano**, untuk menghitung besarnya perpindahan dan mengontrol deformasi dalam batas yang aman.

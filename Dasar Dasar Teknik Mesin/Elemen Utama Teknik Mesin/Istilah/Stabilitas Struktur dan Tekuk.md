@@ -1,0 +1,4 @@
+# Stabilitas Struktur dan Tekuk
+Stabilitas struktur adalah kemampuan suatu struktur untuk mempertahankan posisi keseimbangan awalnya saat menerima beban atau gangguan kecil. Sementara itu, **tekuk (buckling)** adalah jenis kegagalan stabilitas di mana elemen langsing yang menerima beban tekan tiba-tiba melengkung ke samping secara drastis, bahkan jauh sebelum materialnya sendiri mencapai batas luluh (_yield strength_) atau hancur
+
+Terutama dalam elemen yang mengalami beban tekan. Ketika suatu batang panjang dikenai gaya tekan, ada kemungkinan bahwa batang tersebut tidak hanya akan mengalami pemendekan tetapi juga melengkung, yang disebut sebagai tekuk. Tekuk dapat menyebabkan kegagalan mendadak dalam struktur meskipun tegangan tekan yang bekerja masih berada dalam batas elastis material. Oleh karena itu, analisis stabilitas menjadi sangat penting dalam desain kolom bangunan, menara, dan elemen struktural lainnya yang mengalami beban tekan.

@@ -35,9 +35,5 @@ Membahas dasar-dasar teknik mesin.
 Membahas mekanika bahan dan istilah terkait.
 
 - [[Dasar Dasar Teknik Mesin/Elemen Utama Teknik Mesin/Konsep Dasar Mekanika Bahan|Konsep Dasar Mekanika Bahan]]
-
-### Istilah
-
-- [[Dasar Dasar Teknik Mesin/Elemen Utama Teknik Mesin/Istilah/Elastisitas dan Plastisitas|Elastisitas dan Plastisitas]]
-- [[Dasar Dasar Teknik Mesin/Elemen Utama Teknik Mesin/Istilah/Momen Inersia dan Tegangan Lentur|Momen Inersia dan Tegangan Lentur]]
-- [[Dasar Dasar Teknik Mesin/Elemen Utama Teknik Mesin/Istilah/Tegangan dan Regangan|Tegangan dan Regangan]]
+- [[Perancangan Material dan Struktur Bedasarkan Mekanika Bahan]]
+- 
