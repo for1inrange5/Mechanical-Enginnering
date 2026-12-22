@@ -19,21 +19,31 @@ Membahas perbedaan Engine dan Machine, penjelasan mekanisme dan mesin, mekanisas
 
 Membahas dasar-dasar teknik mesin.
 
-- [[Dasar Dasar Teknik Mesin/Pengantar Teknik Mesin/Definisi Teknik Mesin|Definisi Teknik Mesin]]
-- [[Dasar Dasar Teknik Mesin/Pengantar Teknik Mesin/Elemen Utama Teknik Mesin|Elemen Utama Teknik Mesin]]
-- [[Dasar Dasar Teknik Mesin/Pengantar Teknik Mesin/Proses Desain dalam Teknik Mesin|Proses Desain dalam Teknik Mesin]]
-- [[Dasar Dasar Teknik Mesin/Pengantar Teknik Mesin/Pengaruh Teknik Mesin dalam Energi|Pengaruh Teknik Mesin dalam Energi]]
-- [[Dasar Dasar Teknik Mesin/Pengantar Teknik Mesin/Otomatisaasi dan Manufaktur|Otomatisasi dan Manufaktur]]
-- [[Dasar Dasar Teknik Mesin/Pengantar Teknik Mesin/Teknik Mesin di Industri Otomotif|Teknik Mesin di Industri Otomotif]]
-- [[Dasar Dasar Teknik Mesin/Pengantar Teknik Mesin/Peran Teknik Mesin dalam Kesehatan|Peran Teknik Mesin dalam Kesehatan]]
-- [[Dasar Dasar Teknik Mesin/Pengantar Teknik Mesin/Karir dan Peluang di Teknik Mesin|Karir dan Peluang di Teknik Mesin]]
+- [[Definisi Teknik Mesin|Definisi Teknik Mesin]]
+- [[Elemen Utama Teknik Mesin|Elemen Utama Teknik Mesin]]
+- [[Proses Desain dalam Teknik Mesin|Proses Desain dalam Teknik Mesin]]
+- [[Pengaruh Teknik Mesin dalam Energi|Pengaruh Teknik Mesin dalam Energi]]
+- [[Otomatisaasi dan Manufaktur|Otomatisasi dan Manufaktur]]
+- [[Teknik Mesin di Industri Otomotif|Teknik Mesin di Industri Otomotif]]
+- [[Peran Teknik Mesin dalam Kesehatan|Peran Teknik Mesin dalam Kesehatan]]
+- [[Karir dan Peluang di Teknik Mesin|Karir dan Peluang di Teknik Mesin]]
 
 ---
 
-## Elemen Utama Teknik Mesin
+## Konsep Dasar Mekanika Bahan
 
 Membahas mekanika bahan dan istilah terkait.
 
-- [[Dasar Dasar Teknik Mesin/Elemen Utama Teknik Mesin/Konsep Dasar Mekanika Bahan|Konsep Dasar Mekanika Bahan]]
-- [[Perancangan Material dan Struktur Bedasarkan Mekanika Bahan]]
+- [[Konsep Dasar Mekanika Bahan|Konsep Dasar Mekanika Bahan]]
+
+
+---
+
+# Bagaimana Mesin Bekerja
+
+- [[Sistem Penyelidikan Mesin]]
+- [[Lima kata yang perlu diketahui]]
+- [[Variabel dan Satuan]]
+- [[Keseimbangan Aliran]]
+- [[Karakteristik Volume Kontrol]]
 - 
