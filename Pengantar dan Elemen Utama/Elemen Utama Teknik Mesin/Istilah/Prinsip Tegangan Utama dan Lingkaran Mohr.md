@@ -5,7 +5,7 @@ Ketika suatu benda diberi beban (tarik, tekan, puntir, atau lentur), bagian dala
 - **Tegangan Utama Minimal (****$\sigma_2$****):** Tarikan paling kecil (atau tekanan paling kuat).
 
 2. Prinsip Lingkaran Mohr
-![[tegangan_mohr.png]]
+![[tegangan_mohr.webp]]
 Cara membaca grafik:
 - **Sumbu datar (Normal Stress, $\sigma$):** Kanan = tarik *(tension, positif)*, kiri = tekan *(compression, negatif)*.
 - **Sumbu tegak (**_**Shear Stress**_**,** **$\tau$**): Menunjukkan besarnya gaya geser/puntir.

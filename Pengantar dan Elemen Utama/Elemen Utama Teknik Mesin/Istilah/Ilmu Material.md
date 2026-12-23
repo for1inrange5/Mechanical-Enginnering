@@ -3,7 +3,7 @@
 
 Jika _Mekanika Bahan_ memperlakukan baja atau karet sebagai "kotak hitam" yang sudah memiliki angka jadi (seperti modulus Young $E$, kekuatan luluh, atau batas lelah), Ilmu Material membuka kotak hitam itu dan menjawab pertanyaan **"mengapa angkanya bisa segitu, dan bagaimana cara mengubahnya?"**
 
-![[ilmu_material.png]]
+![[ilmu_material.webp]]
 
 - **Struktur of Diamond (Intan):** Setiap *carbon atom* terikat oleh oleh *covalent bond* (ikatan kovalen) yang kuat ke segala arah dalam jaringan tiga dimensi yang kaku.
 - **Struktur of Graphite (Grafit):** Atom karbon membentuk lembaran heksagonal yang kuat di dalam satu bidang, tetapi antarlembaranya hanya ditahan oleh *weak binding forces* (gaya ikat lemah).

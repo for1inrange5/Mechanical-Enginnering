@@ -1,6 +1,6 @@
 # Analisis Tegangan Gabungan
 Analisis Tegangan Gabungan adalah cara menghitung dan mengevaluasi total tegangan yang bekerja di satu titik material saat komponen menerima beberapa jenis bahan sekaligus.
-![[stress_engineering.png]]
+![[stress_engineering.webp]]
 Bahan dasar tegangan pada gambar di atas:
 - **Tension (Tarik):** ditarik memanjang.
 - **Compression (Tekan):** didorong memendek.

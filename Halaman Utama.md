@@ -2,7 +2,7 @@
 
 ---
 
-## Perbedaan Enjin dan Mesin - Scribd
+## Perbedaan Enjin dan Mesin
 
 Membahas perbedaan Engine dan Machine, penjelasan mekanisme dan mesin, mekanisasi, dan prinsip-prinsip dasar perencanaan elemen mesin.
 
@@ -46,4 +46,5 @@ Membahas mekanika bahan dan istilah terkait.
 - [[Variabel dan Satuan]]
 - [[Keseimbangan Aliran]]
 - [[Karakteristik Volume Kontrol]]
-- 
+- [[Menggunakan volume kontrol]]
+- [[Keseimbangan massa dalam mesin]]
