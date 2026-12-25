@@ -1,7 +1,6 @@
 # Variabel dan satuan (2.000)
 
-> [!tip] Inti singkat
-> Daftar simbol variabel, nama besaran, serta padanan satuannya dalam dua sistem utama yang digunakan di **2.000**: English (US Customary) dan Metric (SI).
+Daftar simbol variabel, nama besaran, serta padanan satuannya dalam dua sistem utama yang digunakan di **2.000**: English (US Customary) dan Metric (SI).
 
 <svg viewBox="0 0 680 276" width="100%" xmlns="http://www.w3.org/2000/svg">
   <line x1="16" y1="144" x2="664" y2="144" stroke="#eef0f5" stroke-opacity="0.12" stroke-width="1"/>
@@ -74,8 +73,7 @@
 
 ## Penjelasan besaran
 
-> [!warning] Energi ($E$) vs. torsi ($T$)
-> Meskipun dimensinya sama, torsi ditulis `N·m`, bukan `J`. Energi adalah kerja ($1\text{ J} = 1\text{ N}\cdot\text{m}$), sedangkan torsi adalah momen (gaya × jarak dari sumbu putar). Penulisan `N·m` mencegah keduanya tertukar.
+**Energi ($E$) vs. torsi ($T$):** meskipun dimensinya sama, torsi ditulis `N·m`, bukan `J`. Energi adalah kerja ($1\text{ J} = 1\text{ N}\cdot\text{m}$), sedangkan torsi adalah momen (gaya × jarak dari sumbu putar). Penulisan `N·m` mencegah keduanya tertukar.
 
 ### Besaran mekanik
 
@@ -110,3 +108,5 @@ $$V = I \times R$$
 | Energi | $1\text{ ft}\cdot\text{lbf} \approx 1{,}356\text{ J}$ |
 | Tekanan | $1\text{ psi} \approx 6895\text{ Pa}$ |
 | Kecepatan sudut | $1\text{ rpm} = \frac{2\pi}{60}\text{ rad/s} \approx 0{,}1047\text{ rad/s}$ |
+
+[[Divine Machinery]]

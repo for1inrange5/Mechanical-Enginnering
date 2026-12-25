@@ -1,7 +1,6 @@
 # Keseimbangan massa dalam mesin
 
-> [!tip] Inti singkat
-> Berdasarkan hukum kekekalan massa (massa tidak dapat diciptakan maupun dimusnahkan), seluruh massa yang masuk ke sebuah sistem harus sama dengan massa yang keluar ditambah perubahan massa yang tersimpan di dalamnya. Neraca massa penting karena **massa membawa momentum dan energi**.
+Berdasarkan hukum kekekalan massa (massa tidak dapat diciptakan maupun dimusnahkan), seluruh massa yang masuk ke sebuah sistem harus sama dengan massa yang keluar ditambah perubahan massa yang tersimpan di dalamnya. Neraca massa penting karena **massa membawa momentum dan energi**.
 
 ![[mass_balance.webp]]
 
@@ -11,9 +10,9 @@ $$\sum \dot{m}_{\text{in}} = \sum \dot{m}_{\text{out}} + \frac{d(m_{\text{stored
 
 | Simbol | Nama | Satuan (SI) | Arti fisik |
 | :---: | :--- | :---: | :--- |
-| $\sum \dot{m}_{\text{in}}$ | Laju massa masuk | `kg/s` | Jumlah seluruh massa per detik yang masuk menembus [[Control Surface\|CS]]. Tanda titik ($\dot{m}$) menunjukkan laju aliran; tanda $\sum$ menjumlahkan jika ada lebih dari satu saluran masuk. |
-| $\sum \dot{m}_{\text{out}}$ | Laju massa keluar | `kg/s` | Jumlah seluruh massa per detik yang meninggalkan sistem menembus [[Control Surface\|CS]]. |
-| $\dfrac{d(m_{\text{stored}})}{dt}$ | Laju perubahan massa tersimpan | `kg/s` | Seberapa cepat massa di dalam [[Control Volume\|CV]] bertambah atau berkurang seiring waktu. |
+| $\sum \dot{m}_{\text{in}}$ | Laju massa masuk | `kg/s` | Jumlah seluruh massa per detik yang masuk menembus **CS**. Tanda titik ($\dot{m}$) menunjukkan laju aliran; tanda $\sum$ menjumlahkan jika ada lebih dari satu saluran masuk. |
+| $\sum \dot{m}_{\text{out}}$ | Laju massa keluar | `kg/s` | Jumlah seluruh massa per detik yang meninggalkan sistem menembus **CS**. |
+| $\dfrac{d(m_{\text{stored}})}{dt}$ | Laju perubahan massa tersimpan | `kg/s` | Seberapa cepat massa di dalam **CV** bertambah atau berkurang seiring waktu. |
 
 ## Membaca tanda $\dfrac{d(m_{\text{stored}})}{dt}$
 
@@ -87,3 +86,5 @@ $$\sum \dot{m}_{\text{in}} = \sum \dot{m}_{\text{out}} + \frac{d(m_{\text{stored
 ## Contoh asli (slide)
 
 ![[mass_balance_example.webp]]
+
+[[Divine Machinery]]

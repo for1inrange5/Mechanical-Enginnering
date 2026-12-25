@@ -1,7 +1,6 @@
 # Lima kata "F" yang perlu diketahui
 
-> [!tip] Inti singkat
-> Untuk memahami suatu sistem teknik secara utuh, ada lima kata berawalan huruf "F" yang selalu saling berkaitan: **Function**, **Form**, **Physics**, **Flows**, dan **Fabrication**.
+Untuk memahami suatu sistem teknik secara utuh, ada lima kata berawalan huruf "F" yang selalu saling berkaitan: **Function**, **Form**, **Physics**, **Flows**, dan **Fabrication**.
 
 <svg viewBox="0 0 680 288" width="100%" xmlns="http://www.w3.org/2000/svg">
   <polygon points="340,60 420,118 390,210 290,210 260,118" fill="#60a5fa" fill-opacity="0.04" stroke="#eef0f5" stroke-opacity="0.18" stroke-width="1.1" stroke-dasharray="4 4"/>
@@ -45,15 +44,16 @@
 | **Function** | Fungsi | Apa tujuan sistem dan mengapa diperlukan? | Siapa pengguna, apa yang dilakukan, kapan, dan di mana |
 | **Form** | Bentuk | Seperti apa wujudnya dan bagaimana ia bergerak? | Komponen fisik dan mekanisme gerak |
 | **Physics** | Fisika | Hukum fisika apa yang menentukan dan membatasi performa? | Misalnya hukum Pascal |
-| **Flows** | Aliran | Apa yang dipindahkan mesin dari satu tempat ke tempat lain? | Massa, energi, momentum → [[Keseimbangan Aliran]] |
+| **Flows** | Aliran | Apa yang dipindahkan mesin dari satu tempat ke tempat lain? | Massa, energi, momentum → **Keseimbangan Aliran** |
 | **Fabrication** | Fabrikasi / pembuatan | Bagaimana perangkat dibuat dan apa pengaruhnya ke performa? | Misalnya kualitas sambungan pipa |
 
 ## Saling berkaitan dan bergantung kondisi
 
-> [!note] Catatan
-> Kelima "F" ini tidak berdiri sendiri, melainkan saling berkaitan. Prioritas dan perilaku tiap "F" dapat berubah bergantung pada waktu atau kondisi operasi sebuah mesin.
+Kelima "F" ini tidak berdiri sendiri, melainkan saling berkaitan. Prioritas dan perilaku tiap "F" dapat berubah bergantung pada waktu atau kondisi operasi sebuah mesin.
 
 | Contoh mesin | Variasi kondisi operasi |
 | :--- | :--- |
 | Pesawat terbang | Kecepatan tinggi · kecepatan rendah · saat di darat |
 | Mobil | Dalam keadaan diam · kecepatan tinggi · saat terjadi tabrakan |
+
+[[Divine Machinery]]

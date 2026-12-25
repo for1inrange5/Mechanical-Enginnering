@@ -1,7 +1,6 @@
 # Control Surface (CS)
 
-> [!tip] Inti singkat
-> **Control Surface (CS)** adalah kulit atau garis batas imajiner yang kita gambar sendiri untuk membungkus [[Control Volume|Control Volume (CV)]]. Di ambang batas inilah kita menghitung massa dan momentum yang keluar-masuk.
+**Control Surface (CS)** adalah kulit atau garis batas imajiner yang kita gambar sendiri untuk membungkus **Control Volume (CV)**. Di ambang batas inilah kita menghitung massa dan momentum yang keluar-masuk.
 
 ## Analogi botol dan kamar
 
@@ -40,7 +39,7 @@
   <text x="504" y="176" text-anchor="middle" dominant-baseline="central" font-family="'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif" font-size="11" fill="#7a8296">Momentum flow dihitung saat menembus CS</text>
 </svg>
 
-- **[[Control Volume]] (CV)** = ruang di dalam botol (tempat air berada) atau isi kamar.
+- **Control Volume (CV)** = ruang di dalam botol (tempat air berada) atau isi kamar.
 - **Control Surface (CS)** = dinding plastik, tutup, dan mulut botol (yang memisahkan bagian dalam dari dunia luar) atau tembok dan ambang pintu.
 
 ### Apa maksudnya "nembus CS"
@@ -69,15 +68,14 @@ Tidak selalu. Bentuk CS mengikuti kasus yang sedang dianalisis:
 
 ## Hubungan ke momentum flow
 
-Saat fluida mengalir menembus **CS** dengan laju aliran massa $\dot{m}$ (`kg/s`) dan kecepatan $\vec{v}$ (`m/s`), kita menghitung **[[Momentum Flow]]**:
+Saat fluida mengalir menembus **CS** dengan laju aliran massa $\dot{m}$ (`kg/s`) dan kecepatan $\vec{v}$ (`m/s`), kita menghitung **Momentum Flow**:
 
 $$\dot{P} = \dot{m}\,\vec{v}$$
 
 - **Satuan:** $\text{kg}\cdot\text{m/s}^2 = \text{N}$ (sama dengan gaya).
 - **Contoh pada roket:** gas buang ditembak keluar menembus CS di mulut nosel ke arah bawah, sehingga otomatis muncul gaya dorong balik (*thrust*) ke atas pada roket tanpa perlu lantai atau udara luar sebagai tumpuan.
 
-> [!important] Aturan pengukuran (*inertial frame*)
-> Kecepatan $\vec{v}$ yang dipakai saat menghitung *momentum flow* menembus CS harus diukur dari *inertial frame* (kerangka acuan yang diam atau bergerak lurus dengan kecepatan konstan, tidak sedang berakselerasi atau berbelok).
+**Aturan pengukuran (*inertial frame*):** kecepatan $\vec{v}$ yang dipakai saat menghitung *momentum flow* menembus CS harus diukur dari *inertial frame* (kerangka acuan yang diam atau bergerak lurus dengan kecepatan konstan, tidak sedang berakselerasi atau berbelok).
 
 ## Tips memilih CS saat mengerjakan soal
 
@@ -118,3 +116,5 @@ $$\dot{P} = \dot{m}\,\vec{v}$$
 1. Taruh garis **CS** tepat di titik yang gaya atau alirannya ingin dicari (misalnya memotong mulut nosel atau belokan pipa).
 2. Buat **CS** memotong aliran di lokasi yang data kecepatan atau laju massanya sudah diketahui.
 3. Ingat: yang menembus CS bukan *control volume*-nya, melainkan massa atau fluida yang melewati batas tersebut.
+
+[[Divine Machinery]]

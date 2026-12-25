@@ -1,7 +1,6 @@
 # Using Control Volume
 
-> [!tip] Inti singkat
-> Enam langkah praktis untuk menganalisis sistem teknik menggunakan [[Control Volume|control volume (CV)]], yaitu ruang khayal yang digambar di sekeliling suatu area untuk menghitung aliran yang masuk dan keluar.
+Enam langkah praktis untuk menganalisis sistem teknik menggunakan **control volume (CV)**, yaitu ruang khayal yang digambar di sekeliling suatu area untuk menghitung aliran yang masuk dan keluar.
 
 <svg viewBox="0 0 680 216" width="100%" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -52,12 +51,12 @@
 
 Tentukan dulu arah sumbu $x, y, z$ agar hitunganmu sesederhana mungkin:
 - Biasanya sumbu dibuat sejajar atau tegak lurus dengan arah aliran supaya tidak perlu menguraikan vektor dengan sinus atau cosinus.
-- Khusus untuk analisis [[Momentum Flow|momentum]], wajib memakai kerangka acuan inersia (*inertial reference frame*), artinya titik acuan harus diam atau bergerak dengan kecepatan konstan (tidak mengalami percepatan), karena hukum Newton ($F = ma$) berlaku langsung di kerangka tersebut.
+- Khusus untuk analisis **momentum**, wajib memakai kerangka acuan inersia (*inertial reference frame*), artinya titik acuan harus diam atau bergerak dengan kecepatan konstan (tidak mengalami percepatan), karena hukum Newton ($F = ma$) berlaku langsung di kerangka tersebut.
 
 ### 2. Place boundaries to your advantage *(may cut through anything)*
 *(Letakkan batas sesuai keuntunganmu)*
 
-Garis batas [[Control Surface|control surface (CS)]] itu imajiner, jadi bebas memotong benda padat, fluida, dinding pipa, atau apa saja. Kunci penempatannya ada dua:
+Garis batas **control surface (CS)** itu imajiner, jadi bebas memotong benda padat, fluida, dinding pipa, atau apa saja. Kunci penempatannya ada dua:
 - Taruh di tempat yang variabelnya sudah diketahui (misalnya tekanan, kecepatan, atau suhu di ujung masuk pipa).
 - Taruh di tempat yang variabelnya ingin dicari (misalnya gaya tumpuan pipa atau kecepatan keluar).
 
@@ -93,7 +92,7 @@ Garis batas [[Control Surface|control surface (CS)]] itu imajiner, jadi bebas me
 ### 4. Draft flow balance equations *(for rough equations)*
 *(Susun persamaan kesetimbangan aliran secara kasar)*
 
-Tulis kerangka dasar hukum kekekalannya dulu sebelum masuk ke rumus detail (lihat [[Keseimbangan Aliran]]):
+Tulis kerangka dasar hukum kekekalannya dulu sebelum masuk ke rumus detail (lihat **Keseimbangan Aliran**):
 
 $$\text{Masuk} - \text{Keluar} + \text{Dibangkitkan} = \text{Akumulasi (perubahan di dalam)}$$
 
@@ -103,9 +102,9 @@ Misalnya untuk kondisi *steady state* (tunak), bagian akumulasi = 0.
 *(Masukkan rumus fisika ke dalam kerangka tadi)*
 
 Ganti istilah umum di langkah 4 dengan persamaan fisika yang sesuai:
-- Laju aliran massa: $\dot{m} = \rho A v$ (cek satuan di [[Variabel dan Satuan]])
+- Laju aliran massa: $\dot{m} = \rho A v$ (cek satuan di **Variabel dan Satuan**)
 - Gaya tekanan: $F = P \cdot A$
-- Laju momentum: $\dot{P} = \dot{m}\,v$ (lihat [[Momentum Flow]])
+- Laju momentum: $\dot{P} = \dot{m}\,v$ (lihat **Momentum Flow**)
 - Hukum kekekalan energi / termodinamika
 
 ### 6. Solve equations
@@ -125,3 +124,5 @@ Lakukan aljabar untuk mencari variabel yang tidak diketahui, misalnya gaya reaks
 | 4 | Draft neraca | $\text{Masuk} - \text{Keluar} + \text{Dibangkitkan} = \text{Akumulasi}$ |
 | 5 | Isi rumus fisika | $\rho A v$, $P \cdot A$, $\dot{m}v$, energi |
 | 6 | Selesaikan | Aljabar untuk variabel yang dicari |
+
+[[Divine Machinery]]

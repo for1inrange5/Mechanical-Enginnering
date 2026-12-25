@@ -1,7 +1,6 @@
 # Sistem Penyelidikan Mesin
 
-> [!tip] Inti singkat
-> Catatan ini adalah titik awal yang terstruktur untuk mempelajari cara kerja sebuah mesin. Seiring bertambahnya pengalaman, kita belajar mengenali hal-hal terpenting dengan bantuan kerangka bantu ("penopang"), yaitu **Sistem 2.000** dan [[Lima kata yang perlu diketahui|lima kata "F"]].
+Catatan ini adalah titik awal yang terstruktur untuk mempelajari cara kerja sebuah mesin. Seiring bertambahnya pengalaman, kita belajar mengenali hal-hal terpenting dengan bantuan kerangka bantu ("penopang"), yaitu **Sistem 2.000** dan **lima kata "F"**.
 
 <svg viewBox="0 0 680 220" width="100%" xmlns="http://www.w3.org/2000/svg">
   <line x1="16" y1="12" x2="664" y2="12" stroke="#eef0f5" stroke-opacity="0.12" stroke-width="1"/>
@@ -57,8 +56,7 @@
 
 ## Keterbatasan pemikiran sistematis
 
-> [!warning] Hal yang perlu diwaspadai
-> Pendekatan sistematis sangat membantu, tetapi tetap perlu diuji dengan penalaran.
+Pendekatan sistematis sangat membantu, tetapi tetap perlu diuji dengan penalaran.
 
 1. **Berisiko menjadi seperti robot.** Jika terlalu kaku mengikuti langkah dan prosedur, kita bisa bekerja secara mekanis tanpa lagi mempertanyakan apakah langkahnya masih masuk akal.
 2. **Berisiko berpikir "inside the box".** Karena pendekatan sistematis bekerja dengan kerangka dan komponen yang jelas, kita bisa terpaku pada daftar tersebut dan lupa mempertimbangkan kemungkinan di luarnya, misalnya komponen atau cara kerja baru yang belum ada di daftar.
@@ -66,4 +64,6 @@
 
 ## Sistem 2.000
 
-Lima kata yang dimulai dengan huruf "F" akan membantu Anda mengenali hal-hal yang paling penting pada sebuah mesin: [[Lima kata yang perlu diketahui]].
+Lima kata yang dimulai dengan huruf "F" akan membantu Anda mengenali hal-hal yang paling penting pada sebuah mesin: **Lima kata yang perlu diketahui**.
+
+[[Divine Machinery]]

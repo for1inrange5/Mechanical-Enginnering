@@ -1,7 +1,6 @@
 # Karakteristik volume kontrol
 
-> [!tip] Inti singkat
-> **Volume kontrol (CV)** adalah batas buatan untuk menyederhanakan analisis. Hukum fisika dasar paling mudah diterapkan pada satu kumpulan benda yang diam dan jelas; padahal pada mesin jet, pompa, pipa, atau AC, zatnya terus mengalir dan berubah-ubah. Jadi yang merepotkan adalah zat yang mengalir, bukan benda fisiknya.
+**Volume kontrol (CV)** adalah batas buatan untuk menyederhanakan analisis. Hukum fisika dasar paling mudah diterapkan pada satu kumpulan benda yang diam dan jelas; padahal pada mesin jet, pompa, pipa, atau AC, zatnya terus mengalir dan berubah-ubah. Jadi yang merepotkan adalah zat yang mengalir, bukan benda fisiknya.
 
 <svg viewBox="0 0 680 212" width="100%" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -47,7 +46,7 @@
 
 ## Dua sifat utama volume kontrol
 
-- **Permukaan "berpori" ([[Control Surface|control surface / CS]]):** aliran zat (massa, energi, momentum) dapat keluar-masuk melewati batas CV.
+- **Permukaan "berpori" (control surface / CS):** aliran zat (massa, energi, momentum) dapat keluar-masuk melewati batas CV.
 - **Karakteristik "kokoh":**
   - Gaya dapat bekerja pada batas volume kontrol.
   - Gaya dapat ditimbulkan oleh batas-batas volume kontrol.
@@ -58,3 +57,5 @@
 | :--- | :--- | :--- |
 | Volume kontrol tetap (*fixed CV*) | Tidak berubah posisi maupun bentuknya seiring berjalannya waktu. | Seringkali (namun tidak selalu) saat jalur aliran bersifat statis. |
 | Volume kontrol bergerak (*moving CV*) | Dapat berubah posisi maupun bentuknya seiring berjalannya waktu. | Seringkali (namun tidak selalu) saat jalur aliran mengalami perubahan bentuk. |
+
+[[Divine Machinery]]

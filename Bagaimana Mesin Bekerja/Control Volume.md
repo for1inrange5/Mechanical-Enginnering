@@ -1,7 +1,6 @@
 # Control Volume (CV)
 
-> [!tip] Inti singkat
-> **Control Volume (CV)** adalah ruang imajiner 3D yang kita pilih sendiri untuk menganalisis aliran fluida, massa, momentum, atau energi yang ada di dalamnya, dibungkus oleh [[Control Surface|Control Surface (CS)]].
+**Control Volume (CV)** adalah ruang imajiner 3D yang kita pilih sendiri untuk menganalisis aliran fluida, massa, momentum, atau energi yang ada di dalamnya, dibungkus oleh **Control Surface (CS)**.
 
 <svg viewBox="0 0 680 232" width="100%" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -56,7 +55,7 @@
 ## Analogi botol dan kamar
 
 - **Control Volume (CV)** = ruang di dalam botol (tempat air berada) atau isi ruangan/kamar.
-- **[[Control Surface]] (CS)** = dinding plastik, tutup, dan mulut botol atau tembok dan ambang pintu yang membatasi isi dengan dunia luar.
+- **Control Surface (CS)** = dinding plastik, tutup, dan mulut botol atau tembok dan ambang pintu yang membatasi isi dengan dunia luar.
 
 ### Beda "lewat CV" dan "nembus CS"
 
@@ -67,7 +66,7 @@
 
 | Jenis | Ciri utama | Contoh | Catatan |
 | :--- | :--- | :--- | :--- |
-| Fixed CV (diam / statis) | Posisi dan bentuk tidak bergerak terhadap tanah. | Potongan pipa air, nosel diam, tangki penampungan. | Analisis paling sederhana (lihat [[Karakteristik Volume Kontrol]]). |
+| Fixed CV (diam / statis) | Posisi dan bentuk tidak bergerak terhadap tanah. | Potongan pipa air, nosel diam, tangki penampungan. | Analisis paling sederhana (lihat **Karakteristik Volume Kontrol**). |
 | Moving CV (bergerak) | Ikut bergerak bersama benda yang diamati. | Bodi roket yang sedang melesat, mesin jet pesawat. | Jika CV ikut berakselerasi (bukan *inertial frame*), perhitungan gaya butuh koreksi atau tetap diukur terhadap acuan inersia. |
 
 ## Sifat aliran di dalam CV
@@ -81,7 +80,7 @@ Tidak semua CV harus punya pintu masuk dan keluar sekaligus:
 
 ## Neraca massa di Control Volume
 
-Hal yang paling sering dicek pertama kali adalah keseimbangan massa (*mass balance*, lihat contoh lengkap di [[Keseimbangan massa dalam mesin]]):
+Hal yang paling sering dicek pertama kali adalah keseimbangan massa (*mass balance*, lihat contoh lengkap di **Keseimbangan massa dalam mesin**):
 
 $$\sum \dot{m}_{\text{in}} = \sum \dot{m}_{\text{out}} + \frac{dm_{\text{stored}}}{dt}$$
 
@@ -93,4 +92,6 @@ Jika kondisi sudah stabil (*steady state*), isi di dalam CV tidak berubah sehing
 
 ## Hubungan ke momentum flow
 
-CV sendiri tidak menghasilkan dorongan karena ia hanyalah ruang imajiner. Gaya dorong muncul ketika massa/fluida mengalir menembus [[Control Surface|CS]] dengan [[Momentum Flow|momentum flow]] ($\dot{P} = \dot{m}\,\vec{v}$), misalnya gas buang yang keluar dari mulut nosel roket sehingga menimbulkan gaya dorong balik (*thrust*) pada bodi roket.
+CV sendiri tidak menghasilkan dorongan karena ia hanyalah ruang imajiner. Gaya dorong muncul ketika massa/fluida mengalir menembus **CS** dengan **momentum flow** ($\dot{P} = \dot{m}\,\vec{v}$), misalnya gas buang yang keluar dari mulut nosel roket sehingga menimbulkan gaya dorong balik (*thrust*) pada bodi roket.
+
+[[Divine Machinery]]

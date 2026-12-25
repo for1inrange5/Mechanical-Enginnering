@@ -1,7 +1,6 @@
 # Keseimbangan aliran (flow balances)
 
-> [!tip] Inti singkat
-> Jika perilaku suatu aliran ($B$) bersifat deterministik, kita dapat memodelkannya dengan persamaan neraca $\sum B_{\text{masuk}} = \sum B_{\text{keluar}} + \sum B_{\text{tersimpan}}$. Banyak analisis teknik bertumpu pada prinsip ini, dengan pola pikir utama: **setelah = sebelum + perubahan**.
+Jika perilaku suatu aliran ($B$) bersifat deterministik, kita dapat memodelkannya dengan persamaan neraca $\sum B_{\text{masuk}} = \sum B_{\text{keluar}} + \sum B_{\text{tersimpan}}$. Banyak analisis teknik bertumpu pada prinsip ini, dengan pola pikir utama: **setelah = sebelum + perubahan**.
 
 <svg viewBox="0 0 680 224" width="100%" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -45,17 +44,16 @@ $$\sum B_{\text{masuk}} = \sum B_{\text{keluar}} + \sum B_{\text{tersimpan}}$$
 
 - **Contoh aliran ($B$):** massa, energi, dan momentum.
 - Banyak analisis teknik didasarkan pada aliran.
-- **Isu utama:** selalu berpikir dengan kerangka **setelah = sebelum + perubahan** (bentuk ekuivalen di [[Using Control Volume]]: $\text{Masuk} - \text{Keluar} = \text{Akumulasi}$).
+- **Isu utama:** selalu berpikir dengan kerangka **setelah = sebelum + perubahan** (bentuk ekuivalen di **Using Control Volume**: $\text{Masuk} - \text{Keluar} = \text{Akumulasi}$).
 
-> [!note] Definisi deterministik
-> Deterministik adalah sifat suatu sistem, proses, atau pandangan yang hasilnya sudah ditentukan secara pasti oleh kondisi awal dan aturan sebab-akibat, tanpa ruang untuk kebetulan atau keacakan.
+**Deterministik** adalah sifat suatu sistem, proses, atau pandangan yang hasilnya sudah ditentukan secara pasti oleh kondisi awal dan aturan sebab-akibat, tanpa ruang untuk kebetulan atau keacakan.
 
 ## Syarat menggunakan keseimbangan aliran
 
-1. Memahami jenis aliran dan variabel turunannya (lihat [[Variabel dan Satuan]]).
+1. Memahami jenis aliran dan variabel turunannya (lihat **Variabel dan Satuan**).
 2. Memahami fisika yang mengkarakterisasi aliran tersebut.
 3. Menentukan sistem koordinat kerja (arah aliran penting, terutama untuk momentum).
-4. Memahami [[Control Volume|control volume (CV)]] dan *mass volume* (MV).
+4. Memahami **control volume (CV)** dan *mass volume* (MV).
 5. Menentukan penempatan CV yang tepat agar analisis sederhana.
 
 ---
@@ -70,7 +68,7 @@ $$\sum m_{\text{masuk}} = \sum m_{\text{keluar}} + \sum m_{\text{tersimpan}}$$
 Diturunkan terhadap waktu:
 $$\frac{d}{dt}\left(\sum m_{\text{masuk}}\right) = \frac{d}{dt}\left(\sum m_{\text{keluar}} + \sum m_{\text{tersimpan}}\right)$$
 
-Bentuk laju aliran (lihat contoh visual di [[Keseimbangan massa dalam mesin]]):
+Bentuk laju aliran (lihat contoh visual di **Keseimbangan massa dalam mesin**):
 $$\sum \dot{m}_{\text{masuk}} = \sum \dot{m}_{\text{keluar}} + \frac{d}{dt} m_{\text{tersimpan}}$$
 
 ### 2. Momentum ($M$)
@@ -81,7 +79,7 @@ $$\vec{M}_{\text{masuk}} = \vec{M}_{\text{keluar}} + \vec{M}_{\text{tersimpan}}$
 Dijabarkan dengan massa dan kecepatan:
 $$\sum\left(m_{\text{masuk}}\vec{v}_{\text{masuk}}\right) = \sum\left(m_{\text{keluar}}\vec{v}_{\text{keluar}}\right) + \sum\left(m_{\text{sistem}}\vec{v}_{\text{sistem}}\right)$$
 
-Bentuk laju dengan gaya eksternal $\sum \vec{F}$ (terkait [[Momentum Flow]]):
+Bentuk laju dengan gaya eksternal $\sum \vec{F}$ (terkait **Momentum Flow**):
 $$\left[\frac{d\,\sum(m_{\text{masuk}})}{dt}\cdot\vec{v}_{\text{masuk}}\right] + \sum\vec{F} = \left[\frac{d\,\sum(m_{\text{keluar}})}{dt}\cdot\vec{v}_{\text{keluar}}\right] + \frac{d\left(m_{\text{sistem}}\cdot\vec{v}_{\text{sistem}}\right)}{dt}$$
 
 ### 3. Energi ($E$)
@@ -104,3 +102,5 @@ $$\sum P_{\text{masuk}} = \sum P_{\text{keluar}} + \sum\left(\frac{dE_{\text{ter
 | Massa ($m$) | $\sum m_{\text{in}} = \sum m_{\text{out}} + m_{\text{stored}}$ | $\sum \dot{m}_{\text{in}} = \sum \dot{m}_{\text{out}} + \frac{dm_{\text{stored}}}{dt}$ | Skalar | `kg/s` |
 | Momentum ($M$) | $\vec{M}_{\text{in}} = \vec{M}_{\text{out}} + \vec{M}_{\text{stored}}$ | $\sum \dot{m}_{\text{in}}\vec{v}_{\text{in}} + \sum\vec{F} = \sum \dot{m}_{\text{out}}\vec{v}_{\text{out}} + \frac{d(m\vec{v})_{\text{sys}}}{dt}$ | Vektor | `N` ($\text{kg}\cdot\text{m/s}^2$) |
 | Energi ($E$) | $\sum E_{\text{in}} = \sum E_{\text{out}} + E_{\text{stored}}$ | $\sum P_{\text{in}} = \sum P_{\text{out}} + \sum\frac{dE_{\text{stored}}}{dt}$ | Skalar | `W` (`J/s`) |
+
+[[Divine Machinery]]

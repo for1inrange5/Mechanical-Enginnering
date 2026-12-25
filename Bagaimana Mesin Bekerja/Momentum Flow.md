@@ -1,11 +1,10 @@
 # Momentum flow
 
-> [!tip] Inti singkat
-> **Momentum flow** (laju aliran momentum) adalah ukuran seberapa besar daya dobrak atau momentum yang dibawa oleh suatu fluida saat mengalir menembus [[Control Surface|Control Surface (CS)]] setiap detiknya ($\dot{P} = \dot{m}\,\vec{v}$), dengan kecepatan yang diukur terhadap *inertial frame*.
+**Momentum flow** (laju aliran momentum) adalah ukuran seberapa besar daya dobrak atau momentum yang dibawa oleh suatu fluida saat mengalir menembus **Control Surface (CS)** setiap detiknya ($\dot{P} = \dot{m}\,\vec{v}$), dengan kecepatan yang diukur terhadap *inertial frame*.
 
 ## Analogi gerobak dan roket
 
-Momentum flow bukan dorongan karena gas atau air mentok ke lantai maupun udara luar, melainkan dorongan balik saat massa dilempar keluar menembus batas [[Control Surface]].
+Momentum flow bukan dorongan karena gas atau air mentok ke lantai maupun udara luar, melainkan dorongan balik saat massa dilempar keluar menembus batas Control Surface.
 
 <svg viewBox="0 0 680 232" width="100%" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -100,12 +99,12 @@ Karena momentum bergantung pada kecepatan $\vec{v}$ yang merupakan vektor, momen
 - **Kecepatan berubah** (misal air dipercepat di nosel yang menyempit) memunculkan gaya.
 - **Arah berubah** (misal air berbelok di tikungan pipa) memunculkan gaya pada dinding pipa.
 
-> [!important] Aturan wajib: inertial frame
-> Rumus standar momentum flow dan keseimbangan gaya Newton hanya valid jika kecepatan $\vec{v}$ diukur dari *inertial frame*, yaitu kerangka acuan yang:
-> 1. Hukum I Newton berlaku normal (benda bebas gaya tetap diam atau bergerak lurus konstan).
-> 2. Diam atau bergerak lurus dengan kecepatan konstan terhadap *inertial frame* lainnya (tidak sedang berakselerasi atau berbelok).
+**Aturan wajib (*inertial frame*):** rumus standar momentum flow dan keseimbangan gaya Newton hanya valid jika kecepatan $\vec{v}$ diukur dari *inertial frame*, yaitu kerangka acuan yang:
 
-## Contoh efek di [[Control Volume]] bergerak (roket)
+1. Hukum I Newton berlaku normal (benda bebas gaya tetap diam atau bergerak lurus konstan).
+2. Diam atau bergerak lurus dengan kecepatan konstan terhadap *inertial frame* lainnya (tidak sedang berakselerasi atau berbelok).
+
+## Contoh efek di Control Volume bergerak (roket)
 
 Pada roket yang sedang menyalakan mesin, gaya dorong (*thrust*) adalah:
 
@@ -155,3 +154,5 @@ $$F_{\text{thrust}} = \dot{m}\,v_e$$
 | :--- | :--- | :--- |
 | Momentum konvektif ($\dot{m}\,\vec{v}$) | Massa berpindah langsung menembus CS | Kontribusi utama yang paling mudah dihitung pada analisis volume atur sederhana (sisi masuk dan keluar). |
 | Momentum viskos | Gesekan antar lapisan fluida | Terjadi pada fluida nyata, misalnya lapisan fluida yang melambat di dekat dinding pipa. |
+
+[[Divine Machinery]]
