@@ -57,5 +57,3 @@
 | :--- | :--- | :--- |
 | Volume kontrol tetap (*fixed CV*) | Tidak berubah posisi maupun bentuknya seiring berjalannya waktu. | Seringkali (namun tidak selalu) saat jalur aliran bersifat statis. |
 | Volume kontrol bergerak (*moving CV*) | Dapat berubah posisi maupun bentuknya seiring berjalannya waktu. | Seringkali (namun tidak selalu) saat jalur aliran mengalami perubahan bentuk. |
-
-[[Divine Machinery]]

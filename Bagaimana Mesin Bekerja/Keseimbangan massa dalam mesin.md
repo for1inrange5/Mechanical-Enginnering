@@ -86,5 +86,3 @@ $$\sum \dot{m}_{\text{in}} = \sum \dot{m}_{\text{out}} + \frac{d(m_{\text{stored
 ## Contoh asli (slide)
 
 ![[mass_balance_example.webp]]
-
-[[Divine Machinery]]

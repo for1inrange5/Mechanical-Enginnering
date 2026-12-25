@@ -154,5 +154,3 @@ $$F_{\text{thrust}} = \dot{m}\,v_e$$
 | :--- | :--- | :--- |
 | Momentum konvektif ($\dot{m}\,\vec{v}$) | Massa berpindah langsung menembus CS | Kontribusi utama yang paling mudah dihitung pada analisis volume atur sederhana (sisi masuk dan keluar). |
 | Momentum viskos | Gesekan antar lapisan fluida | Terjadi pada fluida nyata, misalnya lapisan fluida yang melambat di dekat dinding pipa. |
-
-[[Divine Machinery]]

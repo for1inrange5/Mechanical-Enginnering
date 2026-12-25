@@ -124,5 +124,3 @@ Lakukan aljabar untuk mencari variabel yang tidak diketahui, misalnya gaya reaks
 | 4 | Draft neraca | $\text{Masuk} - \text{Keluar} + \text{Dibangkitkan} = \text{Akumulasi}$ |
 | 5 | Isi rumus fisika | $\rho A v$, $P \cdot A$, $\dot{m}v$, energi |
 | 6 | Selesaikan | Aljabar untuk variabel yang dicari |
-
-[[Divine Machinery]]

@@ -65,5 +65,3 @@ Pendekatan sistematis sangat membantu, tetapi tetap perlu diuji dengan penalaran
 ## Sistem 2.000
 
 Lima kata yang dimulai dengan huruf "F" akan membantu Anda mengenali hal-hal yang paling penting pada sebuah mesin: **Lima kata yang perlu diketahui**.
-
-[[Divine Machinery]]

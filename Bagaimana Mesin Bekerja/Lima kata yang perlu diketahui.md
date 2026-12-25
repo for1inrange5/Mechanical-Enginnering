@@ -55,5 +55,3 @@ Kelima "F" ini tidak berdiri sendiri, melainkan saling berkaitan. Prioritas dan 
 | :--- | :--- |
 | Pesawat terbang | Kecepatan tinggi · kecepatan rendah · saat di darat |
 | Mobil | Dalam keadaan diam · kecepatan tinggi · saat terjadi tabrakan |
-
-[[Divine Machinery]]

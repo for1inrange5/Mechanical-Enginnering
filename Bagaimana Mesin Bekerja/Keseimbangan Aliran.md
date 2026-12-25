@@ -102,5 +102,3 @@ $$\sum P_{\text{masuk}} = \sum P_{\text{keluar}} + \sum\left(\frac{dE_{\text{ter
 | Massa ($m$) | $\sum m_{\text{in}} = \sum m_{\text{out}} + m_{\text{stored}}$ | $\sum \dot{m}_{\text{in}} = \sum \dot{m}_{\text{out}} + \frac{dm_{\text{stored}}}{dt}$ | Skalar | `kg/s` |
 | Momentum ($M$) | $\vec{M}_{\text{in}} = \vec{M}_{\text{out}} + \vec{M}_{\text{stored}}$ | $\sum \dot{m}_{\text{in}}\vec{v}_{\text{in}} + \sum\vec{F} = \sum \dot{m}_{\text{out}}\vec{v}_{\text{out}} + \frac{d(m\vec{v})_{\text{sys}}}{dt}$ | Vektor | `N` ($\text{kg}\cdot\text{m/s}^2$) |
 | Energi ($E$) | $\sum E_{\text{in}} = \sum E_{\text{out}} + E_{\text{stored}}$ | $\sum P_{\text{in}} = \sum P_{\text{out}} + \sum\frac{dE_{\text{stored}}}{dt}$ | Skalar | `W` (`J/s`) |
-
-[[Divine Machinery]]

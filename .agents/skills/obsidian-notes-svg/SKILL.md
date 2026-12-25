@@ -25,7 +25,7 @@ Refines Markdown study notes (especially engineering/STEM vaults in Obsidian) so
    - **Never use Obsidian callout boxes** (`> [!tip]`, `> [!important]`, `> [!warning]`, `> [!note]`, etc.) **or bordered blockquote summaries** (`> **Inti singkat** — ...`)—both read as visual box clutter. Use plain paragraphs, bold inline lead-ins (e.g., `**Aturan pengukuran:** ...`), or clean subheadings instead. Never spam emojis, exclamation marks (`!`), or ALL-CAPS labels.
    - Use Markdown tables for comparisons, symbols, sign rules, and cheat sheets. Inside tables, escape wikilink alias pipes as `\|` (e.g., `[[Control Surface\|CS]]`).
    - Use clean LaTeX (`$...$` and `$$...$$`). Fix broken bold-around-math markers (e.g., `**(**$\perp$**)**` → `**($\perp$)**`) and replace raw HTML `<sub>` with LaTeX where practical.
-   - Keep **only one wikilink per note**, pointing to the vault's main hub page (e.g., `[[Divine Machinery]]` at the end of the note). For mentions of other concepts/notes inline, use plain bold (`**...**`) instead of scattering `[[...]]` links everywhere. (Keep image embeds `![[...]]` untouched.)
+   - **Keep notes free of internal wikilinks** (do not add `[[...]]` inside notes or at the bottom, and do not add navigation footers). The vault's hub page links *into* the notes instead. For mentions of other concepts/notes inline, use plain bold (`**...**`). (Keep image embeds `![[...]]` untouched.)
    - **Do not add bottom navigation footers** (`---` + `**Navigasi:** ...`) unless the user explicitly asks for them.
 5. **Draw transparent inline SVGs.**
    - Pick a distinct layout archetype per note from [svg-patterns.md](./references/svg-patterns.md) so consecutive notes do not look like copies of one card grid. Copy structural baselines from [svg-snippets.md](./examples/svg-snippets.md) and rename every `id` prefix uniquely per note.
@@ -48,7 +48,7 @@ Refines Markdown study notes (especially engineering/STEM vaults in Obsidian) so
 - [ ] One neutral ink ramp, one primary accent, semantic colors only where physically meaningful
 - [ ] Weights `400`–`500` (`600` rarely), sentence case, no `!`, no trailing periods on short SVG labels
 - [ ] Different schematic archetypes across notes (passes the template check)
-- [ ] Only one wikilink per note (pointing to the main hub page); inline concept mentions use `**bold**`
+- [ ] No internal `[[wikilinks]]` inside notes (the hub page links to them); inline concept mentions use `**bold**`
 - [ ] `validate_notes.py` passes with 0 errors and contact-sheet PNGs look balanced
 
 ---

@@ -116,5 +116,3 @@ $$\dot{P} = \dot{m}\,\vec{v}$$
 1. Taruh garis **CS** tepat di titik yang gaya atau alirannya ingin dicari (misalnya memotong mulut nosel atau belokan pipa).
 2. Buat **CS** memotong aliran di lokasi yang data kecepatan atau laju massanya sudah diketahui.
 3. Ingat: yang menembus CS bukan *control volume*-nya, melainkan massa atau fluida yang melewati batas tersebut.
-
-[[Divine Machinery]]

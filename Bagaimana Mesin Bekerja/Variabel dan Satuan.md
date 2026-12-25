@@ -108,5 +108,3 @@ $$V = I \times R$$
 | Energi | $1\text{ ft}\cdot\text{lbf} \approx 1{,}356\text{ J}$ |
 | Tekanan | $1\text{ psi} \approx 6895\text{ Pa}$ |
 | Kecepatan sudut | $1\text{ rpm} = \frac{2\pi}{60}\text{ rad/s} \approx 0{,}1047\text{ rad/s}$ |
-
-[[Divine Machinery]]

@@ -93,5 +93,3 @@ Jika kondisi sudah stabil (*steady state*), isi di dalam CV tidak berubah sehing
 ## Hubungan ke momentum flow
 
 CV sendiri tidak menghasilkan dorongan karena ia hanyalah ruang imajiner. Gaya dorong muncul ketika massa/fluida mengalir menembus **CS** dengan **momentum flow** ($\dot{P} = \dot{m}\,\vec{v}$), misalnya gas buang yang keluar dari mulut nosel roket sehingga menimbulkan gaya dorong balik (*thrust*) pada bodi roket.
-
-[[Divine Machinery]]
