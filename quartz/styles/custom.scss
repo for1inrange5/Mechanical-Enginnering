@@ -1,15 +1,31 @@
 @use "./variables.scss" as *;
 
-// Ensure inline SVG schematics scale cleanly across desktop and mobile
-article svg[viewBox] {
+// Ensure inline note schematic SVGs scale cleanly across desktop and mobile
+// without affecting Quartz UI icons (heading anchors, collapse indicators, etc.)
+article svg[viewBox][width="100%"]:not(.svg-icon) {
   max-width: 100%;
   height: auto;
   display: block;
   margin: 1.25rem auto;
 }
 
+// Keep heading anchor icons transparent inside Quartz v5's .el-h* wrappers
+article a[role="anchor"] {
+  background-color: transparent;
+  color: var(--dark);
+  padding: 0;
+  border-radius: 0;
+  line-height: 1;
+
+  svg {
+    display: inline-block;
+    margin: 0;
+    vertical-align: middle;
+  }
+}
+
 // Inline SVGs in notes use dark-mode palette tokens; remap them cleanly in light mode
-html[saved-theme="light"] article svg {
+html[saved-theme="light"] article svg[viewBox][width="100%"]:not(.svg-icon) {
   [fill="#eef0f5"] {
     fill: #1f2328;
   }
