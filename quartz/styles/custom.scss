@@ -9,19 +9,9 @@ article svg[viewBox][width="100%"]:not(.svg-icon) {
   margin: 1.25rem auto;
 }
 
-// Keep heading anchor icons transparent inside Quartz v5's .el-h* wrappers
+// Hide auto-generated heading anchor links
 article a[role="anchor"] {
-  background-color: transparent;
-  color: var(--dark);
-  padding: 0;
-  border-radius: 0;
-  line-height: 1;
-
-  svg {
-    display: inline-block;
-    margin: 0;
-    vertical-align: middle;
-  }
+  display: none;
 }
 
 // Inline SVGs in notes use dark-mode palette tokens; remap them cleanly in light mode
