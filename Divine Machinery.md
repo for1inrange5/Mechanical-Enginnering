@@ -6,12 +6,12 @@
 
 Membahas perbedaan Engine dan Machine, penjelasan mekanisme dan mesin, mekanisasi, dan prinsip-prinsip dasar perencanaan elemen mesin.
 
-- [[Perbedaan Enjin dan Mesin/Pengertian Elemen Mesin|Pengertian Elemen Mesin]]
-- [[Perbedaan Enjin dan Mesin/Perbedaan Engine dan Machine|Perbedaan Engine dan Machine]]
-- [[Perbedaan Enjin dan Mesin/Mekanisme dan Mesin|Mekanisme dan Mesin]]
-- [[Perbedaan Enjin dan Mesin/Rantai Kinematis dan Derajat Kebebasan|Rantai Kinematis dan Derajat Kebebasan]]
-- [[Perbedaan Enjin dan Mesin/Mekanisasi|Mekanisasi]]
-- [[Perbedaan Enjin dan Mesin/Prinsip-Prinsip Dasar Perencanaan Elemen Mesin|Prinsip-Prinsip Dasar Perencanaan Elemen Mesin]]
+- [[Perbedaan Enjin dan Mesin/1. Perbedaan Engine dan Machine|1. Perbedaan Engine dan Machine]]
+- [[Perbedaan Enjin dan Mesin/2. Mekanisme dan Mesin|2. Mekanisme dan Mesin]]
+- [[Perbedaan Enjin dan Mesin/3. Rantai Kinematis dan Derajat Kebebasan|3. Rantai Kinematis dan Derajat Kebebasan]]
+- [[Perbedaan Enjin dan Mesin/4. Mekanisasi|4. Mekanisasi]]
+- [[Perbedaan Enjin dan Mesin/5. Pengertian Elemen Mesin|5. Pengertian Elemen Mesin]]
+- [[Perbedaan Enjin dan Mesin/6. Prinsip-Prinsip Dasar Perencanaan Elemen Mesin|6. Prinsip-Prinsip Dasar Perencanaan Elemen Mesin]]
 
 ---
 
@@ -19,14 +19,14 @@ Membahas perbedaan Engine dan Machine, penjelasan mekanisme dan mesin, mekanisas
 
 Membahas dasar-dasar teknik mesin.
 
-- [[Definisi Teknik Mesin|Definisi Teknik Mesin]]
-- [[Elemen Utama Teknik Mesin|Elemen Utama Teknik Mesin]]
-- [[Proses Desain dalam Teknik Mesin|Proses Desain dalam Teknik Mesin]]
-- [[Pengaruh Teknik Mesin dalam Energi|Pengaruh Teknik Mesin dalam Energi]]
-- [[Otomatisaasi dan Manufaktur|Otomatisasi dan Manufaktur]]
-- [[Teknik Mesin di Industri Otomotif|Teknik Mesin di Industri Otomotif]]
-- [[Peran Teknik Mesin dalam Kesehatan|Peran Teknik Mesin dalam Kesehatan]]
-- [[Karir dan Peluang di Teknik Mesin|Karir dan Peluang di Teknik Mesin]]
+- [[1. Definisi Teknik Mesin]]
+- [[2. Elemen Utama Teknik Mesin]]
+- [[3. Proses Desain dalam Teknik Mesin]]
+- [[4. Pengaruh Teknik Mesin dalam Energi]]
+- [[5. Otomatisaasi dan Manufaktur|5. Otomatisasi dan Manufaktur]]
+- [[6. Teknik Mesin di Industri Otomotif]]
+- [[7. Peran Teknik Mesin dalam Kesehatan]]
+- [[8. Karir dan Peluang di Teknik Mesin]]
 
 ---
 
@@ -34,20 +34,22 @@ Membahas dasar-dasar teknik mesin.
 
 Membahas mekanika bahan dan istilah terkait.
 
-- [[Konsep Dasar Mekanika Bahan|Konsep Dasar Mekanika Bahan]]
+- [[1. Konsep Dasar Mekanika Bahan]]
 
 
 ---
 
 # Bagaimana Mesin Bekerja
 
-- [[Sistem Penyelidikan Mesin]]
-- [[Lima kata yang perlu diketahui]]
-- [[Variabel dan Satuan]]
-- [[Keseimbangan Aliran]]
-- [[Karakteristik Volume Kontrol]]
-- [[Using Control Volume]]
-- [[Keseimbangan massa dalam mesin]]
-- [[Momentum Flow]]
-- [[Control Volume]]
-- [[Control Surface]]
+- [[1. Sistem Penyelidikan Mesin]]
+- [[2. Lima kata yang perlu diketahui]]
+- [[3. Variabel dan Satuan]]
+- [[4. Keseimbangan Aliran]]
+- [[5. Karakteristik Volume Kontrol]]
+- [[6. Using Control Volume]]
+- [[7. Keseimbangan massa dalam mesin]]
+- [[8. Momentum Flow]]
+- [[9. Control Volume]]
+- [[10. Control Surface]]
+- [[11. Automotive braking system]]
+- [[12. Project Management Basic]]

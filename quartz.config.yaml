@@ -1,0 +1,28 @@
+extends: default
+configuration:
+  pageTitle: "Mechanical Engineering"
+  pageTitleSuffix: " — Mechanical Engineering"
+  enableSPA: true
+  enablePopovers: true
+  analytics: null
+  locale: id-ID
+  baseUrl: for1inrange5.github.io/Mechanical-Enginnering
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - .agents
+    - .github
+    - quartz
+    - quartz.config.yaml
+    - quartz.lock.json
+  links:
+    markdownLinkResolution: shortest
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
+plugins:
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/for1inrange5/Mechanical-Enginnering
