@@ -6,19 +6,6 @@ title: Mechanical Engineering
 
 ---
 
-## Perbedaan Enjin dan Mesin
-
-Membahas perbedaan Engine dan Machine, penjelasan mekanisme dan mesin, mekanisasi, dan prinsip-prinsip dasar perencanaan elemen mesin.
-
-- [[Perbedaan Enjin dan Mesin/1. Perbedaan Engine dan Machine|1. Perbedaan Engine dan Machine]]
-- [[Perbedaan Enjin dan Mesin/2. Mekanisme dan Mesin|2. Mekanisme dan Mesin]]
-- [[Perbedaan Enjin dan Mesin/3. Rantai Kinematis dan Derajat Kebebasan|3. Rantai Kinematis dan Derajat Kebebasan]]
-- [[Perbedaan Enjin dan Mesin/4. Mekanisasi|4. Mekanisasi]]
-- [[Perbedaan Enjin dan Mesin/5. Pengertian Elemen Mesin|5. Pengertian Elemen Mesin]]
-- [[Perbedaan Enjin dan Mesin/6. Prinsip-Prinsip Dasar Perencanaan Elemen Mesin|6. Prinsip-Prinsip Dasar Perencanaan Elemen Mesin]]
-
----
-
 ## Pengantar Teknik Mesin
 
 Membahas dasar-dasar teknik mesin.
@@ -31,6 +18,19 @@ Membahas dasar-dasar teknik mesin.
 - [[6. Teknik Mesin di Industri Otomotif]]
 - [[7. Peran Teknik Mesin dalam Kesehatan]]
 - [[8. Karir dan Peluang di Teknik Mesin]]
+
+---
+
+## Perbedaan Enjin dan Mesin
+
+Membahas perbedaan Engine dan Machine, penjelasan mekanisme dan mesin, mekanisasi, dan prinsip-prinsip dasar perencanaan elemen mesin.
+
+- [[Perbedaan Enjin dan Mesin/1. Perbedaan Engine dan Machine|1. Perbedaan Engine dan Machine]]
+- [[Perbedaan Enjin dan Mesin/2. Mekanisme dan Mesin|2. Mekanisme dan Mesin]]
+- [[Perbedaan Enjin dan Mesin/3. Rantai Kinematis dan Derajat Kebebasan|3. Rantai Kinematis dan Derajat Kebebasan]]
+- [[Perbedaan Enjin dan Mesin/4. Mekanisasi|4. Mekanisasi]]
+- [[Perbedaan Enjin dan Mesin/5. Pengertian Elemen Mesin|5. Pengertian Elemen Mesin]]
+- [[Perbedaan Enjin dan Mesin/6. Prinsip-Prinsip Dasar Perencanaan Elemen Mesin|6. Prinsip-Prinsip Dasar Perencanaan Elemen Mesin]]
 
 ---
 

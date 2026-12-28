@@ -28,6 +28,8 @@ jobs:
           upload-pages-artifact: false
       - name: Inject mobile explorer fix
         run: node .github/scripts/inject-mobile-explorer-fix.mjs "${{ steps.quartz.outputs.output }}"
+      - name: Sort folder pages numerically
+        run: node .github/scripts/sort-folder-pages.mjs "${{ steps.quartz.outputs.output }}"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ steps.quartz.outputs.output }}
