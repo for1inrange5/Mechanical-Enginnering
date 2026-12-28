@@ -30,11 +30,12 @@ article a[role="anchor"] {
 @media (min-width: 1201px) {
   .page:not([data-frame="full-width"]):not([data-frame="minimal"])
     > #quartz-body:has(.sidebar.left > *):not(:has(.sidebar.right > *)) {
+    box-sizing: border-box;
     grid-template:
       "grid-sidebar-left grid-header"
       "grid-sidebar-left grid-center"
       "grid-sidebar-left grid-footer" / 320px minmax(0, 1fr);
-    padding-right: 2rem;
+    padding-right: clamp(4rem, 10vw, 11rem);
   }
 }
 
