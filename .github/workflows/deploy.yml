@@ -21,9 +21,16 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # full history for created/modified dates
-      - uses: quartz-community/action@v1
+      - id: quartz
+        uses: quartz-community/action@v1
         with:
           directory: .
+          upload-pages-artifact: false
+      - name: Inject mobile explorer fix
+        run: node .github/scripts/inject-mobile-explorer-fix.mjs "${{ steps.quartz.outputs.output }}"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ steps.quartz.outputs.output }}
 
   deploy:
     needs: build

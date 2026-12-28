@@ -14,6 +14,14 @@ article a[role="anchor"] {
   display: none;
 }
 
+// Keep mobile explorer drawer closed unless explicitly opened by the toggle
+@media (max-width: 800px) {
+  .explorer:not(.collapsed):not(:has(.mobile-explorer[aria-expanded="true"])) > .explorer-content {
+    visibility: hidden;
+    transform: translateX(-100vw);
+  }
+}
+
 // Inline SVGs in notes use dark-mode palette tokens; remap them cleanly in light mode
 html[saved-theme="light"] article svg[viewBox][width="100%"]:not(.svg-icon) {
   [fill="#eef0f5"] {
