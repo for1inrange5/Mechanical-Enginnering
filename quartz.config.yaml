@@ -26,3 +26,7 @@ plugins:
     options:
       links:
         GitHub: https://github.com/for1inrange5/Mechanical-Enginnering
+  - source: "@quartz-community/graph"
+    enabled: false
+  - source: "@quartz-community/table-of-contents"
+    enabled: false

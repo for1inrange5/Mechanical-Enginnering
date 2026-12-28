@@ -22,6 +22,22 @@ article a[role="anchor"] {
   }
 }
 
+// Collapse empty right sidebar so content uses the freed width without a blank column
+.page > #quartz-body:not(:has(.sidebar.right > *)) > .sidebar.right {
+  display: none;
+}
+
+@media (min-width: 1201px) {
+  .page:not([data-frame="full-width"]):not([data-frame="minimal"])
+    > #quartz-body:has(.sidebar.left > *):not(:has(.sidebar.right > *)) {
+    grid-template:
+      "grid-sidebar-left grid-header"
+      "grid-sidebar-left grid-center"
+      "grid-sidebar-left grid-footer" / 320px minmax(0, 1fr);
+    padding-right: 2rem;
+  }
+}
+
 // Inline SVGs in notes use dark-mode palette tokens; remap them cleanly in light mode
 html[saved-theme="light"] article svg[viewBox][width="100%"]:not(.svg-icon) {
   [fill="#eef0f5"] {
