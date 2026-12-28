@@ -62,5 +62,12 @@ Membahas mekanika bahan dan istilah terkait.
 
 ---
 
+# Elemen Mesin & Mekanisme
+
+Membahas dasar mesin dan komponen hidraulik, rangkaian hidrolik tertutup, roda gigi planet, dan mekanisme ulir.
+
+- [[1. Penjelasan mesin hidraulik]]
 - [[2. Mesin dan komponen hidraulik dasar]]
-- 
+- [[3. Contoh rangkaian hidrolik tertutup]]
+- [[4. Hubungan roda gigi planet]]
+- [[5. Mekanisme ulir]]
