@@ -39,6 +39,7 @@ Membahas dasar-dasar teknik mesin.
 Membahas mekanika bahan dan istilah terkait.
 
 - [[1. Konsep Dasar Mekanika Bahan]]
+- [[2. Kenapa mekanika bahan penting bagi Mesin]]
 
 
 ---
