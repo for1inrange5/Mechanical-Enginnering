@@ -41,6 +41,8 @@ Membahas mekanika bahan dan istilah terkait.
 - [[1. Konsep Dasar Mekanika Bahan]]
 - [[2. Kenapa mekanika bahan penting bagi Mesin]]
 - [[3. Statika dan dinamika]]
+- [[4. Diagram Benda Bebas]]
+- [[5. Tegangan, Regangan, dan Faktor Keamanan]]
 
 
 ---
@@ -69,5 +71,7 @@ Membahas dasar mesin dan komponen hidraulik, rangkaian hidrolik tertutup, roda g
 - [[1. Penjelasan mesin hidraulik]]
 - [[2. Mesin dan komponen hidraulik dasar]]
 - [[3. Contoh rangkaian hidrolik tertutup]]
-- [[4. Hubungan roda gigi planet]]
-- [[5. Mekanisme ulir]]
+- [[4. Roda gigi dasar dan rasio transmisi]]
+- [[5. Hubungan roda gigi planet]]
+- [[6. Poros, bantalan, dan transmisi sabuk–rantai]]
+- [[7. Mekanisme ulir]]
